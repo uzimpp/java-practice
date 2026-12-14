@@ -1,0 +1,25 @@
+info:
+  name: Update Restaurant
+  type: http
+  seq: 4
+
+http:
+  method: PUT
+  url: http://localhost:8090/api/restaurants
+  body:
+    type: json
+    data: |
+      {
+        "id" : 1,
+        "name" : "Art of Coffee",
+        "rating" : 4.5,
+        "location" : "Bangkhen"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
+  forwardAuthorizationHeader: false
